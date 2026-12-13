@@ -37,6 +37,7 @@ console.log("Symbol 1:", s1);
 console.log("Symbol 2:", s2);
 
 console.log("Are symbols equal?", s1 === s2);
+console.log("Symbol Type:", typeof s1);
 
 
 // Additional demonstrations
